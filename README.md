@@ -347,13 +347,7 @@ Things that are declared, partly built, or behave differently from what the name
 - **Rollback is not implemented.** `rollbackPath` is required in the manifest JSON and the rollback APK is cleaned up, but no screen can roll back.
 - **No installer progress overlay.** During installation the button reads "Installing…". There are no `PackageInstaller` session callbacks, and a successful update gives no confirmation message; the app just restarts.
 - **The "Kingdoms Gone" trigger is a placeholder.** Seven taps on the version row are counted on the screen and then call the handler, which keeps a second persisted counter that must also reach seven (so 49 taps), and the wipe it ends in does nothing.
-- **App-level lockout never triggers.** The failed-attempt counter, `maxFailedAttempts` and the "Account Locked" screen exist, but only an unused PIN helper increments the counter. The native prompt's failures are not counted; Android's own biometric lockout is what applies.
-- **Session timeout cannot be set.** It is plumbed through the code but no screen exposes it (see Global App Lock).
 - **No periodic status refresh.** Status is checked on load and on Refresh only.
-- **Status probes are HTTP.** Non-HTTP services show as offline.
-- **Unused code:** `UpdateManager.downloadApkWithProgress`, `deleteAllApks`, `NetworkConfigRepository.testHostConnection` and `resetToDefaults`, the PIN helpers in `SecurityManager`, `AppModel.category`, `AppNetworkConfig.isEnabled`, `customHost` and `useGlobalHosts`, `GlobalNetworkConfig.connectionTimeoutMs`/`readTimeoutMs` (the real timeouts are hard-coded), the `FileProvider` declaration, and the unused dependencies listed above.
-- **Old custom entries keep a raw icon ID.** Entries created before 1.8.0 have no `iconKey`. If a build ever renumbers drawables so that an old ID matches a *different* picker icon, that entry shows the wrong icon until it is deleted and re-created.
-- **Upgrading Pi-Hole.** An existing Pi-Hole entry becomes AdGuard Home with the port and protocol it already had; change them if AdGuard Home listens elsewhere.
 - **Database floor.** Databases older than version 2 cannot be migrated.
 
 ---
@@ -370,26 +364,6 @@ Things that are declared, partly built, or behave differently from what the name
 
 **Add something at runtime:** use **Add New** in Network Configuration; no code change is needed.
 
----
 
-## Change log
-
-Version numbers were assigned by the maintainer and are not strictly increasing; the updater compares the **version code**.
-
-| Version | Code | Changes |
-|---|---|---|
-| **2.1** | 22 | **Home:** the two status tiles are horizontal (wide, stacked one above the other, equal height) instead of vertical (side by side). Icon on the left, name and `n/m Online` on the right; counts, colours, ripple and navigation are unchanged |
-| **2.0** | 21 | **Version code 21 is temporary.** **Home / Dashboard:** the app card list is removed. The welcome block, the overall status summary and the Refresh button stay, and the two small counters become two full-height tiles with ripple feedback: **Apps** (`n/m Online`, opens the new Apps screen) and **Services** (`n/m Online`, opens the Services screen). Home now checks apps and services together |
-| 2.0 | 21 | **New Apps screen** (`apps` route, `AppsScreen` and `AppsViewModel`): the list that used to be on Home, in the same layout as the Services screen |
-| 2.0 | 21 | **Settings:** the Services row is removed. The Services screen, its ViewModel and its route are unchanged and are now reached from Home |
-| 2.0 | 21 | **Navigation drawer:** Home, then an **Apps** section and a **Services** section (only services with "Opens in WebView" on), then Settings. `DrawerViewModel.visibleServices` is renamed `visibleApps` and `visibleWebServices` is added. The unused `services_subtitle` string is removed |
-| **1.8.1** | 20 | **Add New dialog:** opts out of the platform's narrow width (90% of the screen, max 560 dp, centred), taller icon grid (248 dp) with adaptive columns and centred square tiles, scrollable form with pinned Cancel / Add buttons, validation summary, tap-outside-to-dismiss kept |
-| 1.8.1 | 20 | **Auto-update now repeats daily** (24-hour periodic job). It previously ran once and stopped, because nothing ever re-enqueued it |
-| 1.8.1 | 20 | **Network security config:** plain HTTP is now allowed for every host. The manifest's `usesCleartextTraffic` is ignored when a config exists, so only two hard-coded addresses worked before |
-| 1.8.1 | 20 | **Network Configuration:** the protocol dropdown shows your choice immediately and is selectable while Custom URL is on |
-| 1.8.1 | 20 | **Consistency fixes:** drawer "Home" uses its string resource; Services cards say "Opens in app"; Global App Lock wording matches its behaviour; Updates no longer claims rollbacks; sort-order documentation and code agree; unused strings removed; stale comments corrected; README rewritten from the code |
-| 1.8.0 | 19 | Custom URL no longer requires "Opens in WebView" for Services. Pi-Hole became AdGuard Home (DB migration keeps its settings). Auto Ripper and Game Emu removed. Ten new picker icons (31 total). Custom entries store a stable `iconKey`. Database v10 |
-| 1.7.0 | 9 | WebView: slim top bar, collapsible bottom navigation bar, history-aware back handling, dynamic User-Agent. Updater: all `PackageInstaller` failure codes handled, stale APK deleted, failure card with Retry and hints. `truenas_api_key` replaced by a placeholder |
-| 1.4.6 | 8 | Manifest: local-network, nearby-devices and related permissions and hardware features added |
 | 1.4.1 | 8 | Deletion limit removed; Custom URL mode and the ⚙ Advanced Settings dialog added; Custom URL available in Add New |
 | 1.6.2 | 10 | Path Suffix per entry; back button on every screen except Home; "Up to date" badge moved to the right of the version row |
