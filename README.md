@@ -2,6 +2,8 @@
 
 A private Android dashboard for self-hosted services. It opens each service in an in-app WebView, shows whether it is reachable, lets you set hosts and ports per entry, lets you add your own apps and services without rebuilding, and updates itself from a server you control.
 
+!!Disclaimer: This app was made with the assistance of Claude Code. It is AS IS and may not receive updates!!
+
 | | |
 |---|---|
 | **Version** | 2.1 |
