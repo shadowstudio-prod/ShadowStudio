@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==================== BASE THEME ==================== -->
+    <style name="Theme.ShadowStudio" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/shadow_primary</item>
+        <item name="colorOnPrimary">@color/shadow_on_primary</item>
+        <item name="colorPrimaryContainer">@color/shadow_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/shadow_on_primary</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/shadow_secondary</item>
+        <item name="colorOnSecondary">@color/shadow_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/shadow_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/shadow_on_secondary</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/shadow_tertiary</item>
+        <item name="colorOnTertiary">@color/shadow_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/shadow_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/shadow_on_tertiary</item>
+
+        <!-- Status Colors -->
+        <item name="colorError">@color/shadow_error</item>
+        <item name="colorOnError">@color/shadow_on_error</item>
+        <item name="colorErrorContainer">@color/shadow_error_container</item>
+        <item name="colorOnErrorContainer">@color/shadow_on_error</item>
+
+        <!-- Background and Surface Colors -->
+        <item name="android:colorBackground">@color/shadow_background</item>
+        <item name="colorOnBackground">@color/shadow_on_background</item>
+        <item name="colorSurface">@color/shadow_surface</item>
+        <item name="colorOnSurface">@color/shadow_on_surface</item>
+        <item name="colorSurfaceVariant">@color/shadow_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/shadow_on_surface_variant</item>
+
+        <!-- Outline Color -->
+        <item name="colorOutline">@color/shadow_outline</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/shadow_background</item>
+        <item name="android:navigationBarColor">@color/shadow_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Window Properties -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+
+    <!-- ==================== SPLASH THEME ==================== -->
+    <style name="Theme.ShadowStudio.Splash" parent="Theme.ShadowStudio">
+        <item name="android:windowBackground">@color/shadow_background</item>
+        <item name="android:statusBarColor">@color/shadow_background</item>
+        <item name="android:navigationBarColor">@color/shadow_background</item>
+    </style>
+
+    <!-- ==================== LOCKED THEME (for secure activities) ==================== -->
+    <style name="Theme.ShadowStudio.Locked" parent="Theme.ShadowStudio">
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+    <!-- ==================== DIALOG THEME ==================== -->
+    <style name="Theme.ShadowStudio.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/shadow_primary</item>
+        <item name="android:colorBackground">@color/shadow_surface</item>
+        <item name="android:windowBackground">@color/shadow_surface</item>
+        <item name="android:windowMinWidthMajor">65%</item>
+        <item name="android:windowMinWidthMinor">85%</item>
+    </style>
+
+    <!-- ==================== ALERT DIALOG THEME ==================== -->
+    <style name="Theme.ShadowStudio.AlertDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/shadow_primary</item>
+        <item name="android:colorBackground">@color/shadow_surface</item>
+        <item name="android:windowBackground">@color/shadow_surface</item>
+    </style>
+
+</resources>

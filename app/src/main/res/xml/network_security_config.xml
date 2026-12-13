@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<network-security-config>
+    <!--
+        The manifest declares android:usesCleartextTraffic="true", but Android ignores that
+        attribute whenever a network security config exists. Without this block the config
+        below was the ONLY thing allowing plain HTTP, so every host except the two listed
+        was blocked, which defeats the host fields, failover and Custom URL features. This
+        applies the manifest's intent to all hosts. System CAs stay trusted for them.
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- The two private-network hosts additionally trust the private root CA. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">IPV4-Router</domain>
+        <domain includeSubdomains="true">IPV4-VPN(Tailscale)</domain>
+    </domain-config>
+</network-security-config>

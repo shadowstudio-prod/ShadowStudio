@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Beszel icon — server monitoring / activity pulse chart.
+    Matches the 24×24dp vector format used by all other ShadowStudio service icons.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Server rack body -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M2,3 Q2,2 3,2 L21,2 Q22,2 22,3 L22,7 Q22,8 21,8 L3,8 Q2,8 2,7 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M2,10 Q2,9 3,9 L21,9 Q22,9 22,10 L22,14 Q22,15 21,15 L3,15 Q2,15 2,14 Z" />
+
+    <!-- Activity pulse line on bottom server rack -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,17 L7,17 L8.5,14.5 L10,19.5 L11.5,16 L13,17 L16,17"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillType="nonZero" />
+
+    <!-- Status LED dots on top rack -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19,4.5 A1,1 0 1,1 19,5.5 A1,1 0 1,1 19,4.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,4.5 A0.75,0.75 0 1,1 17,5.5 A0.75,0.75 0 1,1 17,4.5 Z" />
+
+    <!-- Status LED dot on middle rack -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19,11.5 A1,1 0 1,1 19,12.5 A1,1 0 1,1 19,11.5 Z" />
+
+    <!-- Bottom standalone pulse bar background -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M2,17 Q2,16 3,16 L21,16 Q22,16 22,17 L22,22 Q22,23 21,23 L3,23 Q2,23 2,22 Z" />
+
+    <!-- Pulse line on bottom bar -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M4,19.5 L6.5,19.5 L8,17.5 L10,21.5 L11.5,18.5 L13,19.5 L15.5,19.5 L17,18 L19,21 L20,19.5" />
+</vector>

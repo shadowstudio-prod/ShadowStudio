@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ==================== APP IDENTITY ==================== -->
+    <string name="app_name">ShadowStudio</string>
+    <string name="app_version">2.1</string>
+
+    <!-- ==================== APPS — DISPLAY NAMES ==================== -->
+    <string name="app_name_beszel">Beszel Hub</string>
+    <string name="app_name_crafty4">Crafty 4</string>
+    <string name="app_name_homeassistant">Home Assistant</string>
+    <string name="app_name_homepage">Homepage</string>
+    <string name="app_name_immich">Immich</string>
+    <string name="app_name_jellyfin">Jellyfin</string>
+    <string name="app_name_n8n">N8N</string>
+    <string name="app_name_nginx">Nginx</string>
+    <string name="app_name_traccar">Tracer</string>
+    <string name="app_name_webui">Open WebUI</string>
+
+    <!-- ==================== APPS — DESCRIPTIONS ==================== -->
+    <string name="service_beszel">Server monitoring dashboard</string>
+    <string name="service_crafty4">Minecraft server manager</string>
+    <string name="service_homeassistant">Home Assistant automation</string>
+    <string name="service_homepage">Personal home dashboard</string>
+    <string name="service_immich">Self-hosted photo server</string>
+    <string name="service_jellyfin">Jellyfin media server</string>
+    <string name="service_n8n">N8N workflow automation</string>
+    <string name="service_nginx">Nginx Proxy Manager</string>
+    <string name="service_traccar">Traccar GPS tracking</string>
+    <string name="service_webui">Open WebUI interface</string>
+
+    <!-- ==================== SERVICES — DISPLAY NAMES ==================== -->
+    <string name="app_name_beszel_agent">Beszel Agent</string>
+    <string name="app_name_cloudflared">Cloudflared</string>
+    <string name="app_name_ollama">Ollama</string>
+    <string name="app_name_adguard">AdGuard Home</string>
+    <string name="app_name_ssupdater">ssupdater</string>
+    <string name="app_name_tailscale">Tailscale</string>
+    <string name="app_name_talk_aio">talk-aio</string>
+    <string name="app_name_vaultwarden">VaultWarden</string>
+
+    <!-- ==================== SERVICES — DESCRIPTIONS ==================== -->
+    <string name="service_beszel_agent">Beszel monitoring agent</string>
+    <string name="service_cloudflared">Cloudflare tunnel daemon</string>
+    <string name="service_ollama">Local LLM inference engine</string>
+    <string name="service_adguard">AdGuard Home DNS ad blocker</string>
+    <string name="service_ssupdater">Nginx file manager</string>
+    <string name="service_tailscale">Tailscale VPN mesh</string>
+    <string name="service_talk_aio">Nextcloud-Talk engine</string>
+    <string name="service_vaultwarden">VaultWarden Admin Panel</string>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_open_drawer">Open navigation drawer</string>
+    <string name="nav_back">Navigate back</string>
+    <string name="nav_config">Configuration</string>
+    <string name="nav_system">System</string>
+    <string name="nav_about">About</string>
+
+    <!-- ==================== AUTHENTICATION ==================== -->
+    <string name="auth_title">Authentication Required</string>
+    <string name="auth_biometric_prompt">Unlock</string>
+    <string name="auth_required_for_security">Authentication required to access security settings</string>
+
+    <!-- ==================== SECURITY SETTINGS ==================== -->
+    <string name="security_title">Security Settings</string>
+    <string name="security_desc">Manage authentication and privacy</string>
+    <string name="security_biometric_enable">Enable Biometric Authentication</string>
+    <string name="security_biometric_desc">Use fingerprint or face recognition</string>
+    <string name="security_pin_enable">Enable PIN Authentication</string>
+    <string name="security_stealth_mode">Stealth Mode</string>
+    <string name="security_stealth_desc">Hide app content in recent apps</string>
+    <string name="security_kill_switch">Kill Switch</string>
+    <string name="security_kill_switch_desc">Close app when leaving foreground</string>
+
+    <!-- ==================== NETWORK SETTINGS ==================== -->
+    <string name="network_title">Network Configuration</string>
+    <string name="network_desc">Configure Hosts and Ports</string>
+    <string name="network_global_settings">Global Settings</string>
+    <string name="network_primary_host">Primary Host IP</string>
+    <string name="network_primary_hint">192.168.x.x</string>
+    <string name="network_backup_host">Backup Host IP (Tailscale)</string>
+    <string name="network_backup_hint">100.x.x.x</string>
+    <string name="network_section_apps">Apps</string>
+    <string name="network_section_services">Services</string>
+    <string name="network_protocol">Protocol</string>
+    <string name="network_port">Port</string>
+    <string name="network_port_hint">8080</string>
+    <string name="network_save_config">Save Configuration</string>
+    <string name="network_add_new">Add New</string>
+    <string name="network_custom_url_label">Host Address</string>
+    <string name="network_custom_url_hint">e.g. 192.168.1.10:8080</string>
+
+    <!-- ==================== HOME SCREEN ==================== -->
+    <string name="home_title">Dashboard</string>
+    <string name="home_welcome">Welcome to ShadowStudio</string>
+    <string name="home_services_online">Services Online</string>
+    <string name="home_services_offline">Services Offline</string>
+    <string name="home_overall_status">%1$d of %2$d online</string>
+    <string name="home_online_label">Online</string>
+    <string name="home_refresh">Refresh</string>
+
+    <!-- ==================== SERVICES SCREEN ==================== -->
+    <string name="services_title">Services</string>
+
+    <!-- ==================== APPS SCREEN ==================== -->
+    <string name="apps_title">Apps</string>
+    <string name="apps_online">Apps Online</string>
+    <string name="apps_offline">Apps Offline</string>
+    <string name="apps_online_summary">%1$d of %2$d apps online</string>
+
+    <!-- ==================== DRAWER SECTIONS ==================== -->
+    <string name="drawer_section_apps">Apps</string>
+    <string name="drawer_section_services">Services</string>
+
+    <!-- ==================== SETTINGS ==================== -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_copyright">©2026 ShadowStudio</string>
+    <string name="manage_services_title">Visibility Manager</string>
+    <string name="manage_services_desc">Show, hide, and reorder services</string>
+
+    <!-- ==================== UPDATE SYSTEM ==================== -->
+    <string name="update_title">Updates</string>
+    <string name="update_desc">Check for and install updates</string>
+    <string name="update_check">Check for Updates</string>
+    <string name="update_json_url">Placeholder</string>
+    <string name="truenas_api_key" tools:ignore="Typos">placeholder</string>
+
+    <!-- ==================== WEB VIEWER ==================== -->
+    <string name="webview_error">Failed to load page</string>
+    <string name="webview_reload">Reload</string>
+    <string name="webview_refresh">Refresh</string>
+    <string name="webview_back">Back</string>
+    <string name="webview_forward">Forward</string>
+    <string name="webview_home">Home</string>
+    <string name="webview_hide_nav">Hide navigation bar</string>
+    <string name="webview_show_nav">Show navigation bar</string>
+
+    <!-- ==================== DIALOGS ==================== -->
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+
+</resources>
