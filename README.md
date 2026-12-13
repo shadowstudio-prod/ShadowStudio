@@ -9,7 +9,7 @@ A private Android dashboard for self-hosted services. It opens each service in a
 | **Version** | 2.1 |
 | **Version code** | 22 |
 | **Package** | `com.shadowhub.studio` |
-| **Android** | min SDK 34 (Android 14), target / compile SDK 36 |
+| **Android** | min SDK 32 (Android 14), target / compile SDK 36 |
 | **Language / UI** | Kotlin 2.3.10, Jetpack Compose (Material 3), always-dark theme |
 | **Architecture** | Single activity, MVVM, Hilt, Room (schema v10), DataStore, WorkManager |
 
