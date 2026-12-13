@@ -31,7 +31,7 @@ This document describes what the code does, checked against the source. Where so
 10. [Project structure](#project-structure)
 11. [Known limitations](#known-limitations)
 12. [Extending the app](#extending-the-app)
-13. [Change log](#change-log)
+13. .[App Images](#Images)
 
 ---
 
@@ -366,6 +366,20 @@ Things that are declared, partly built, or behave differently from what the name
 
 **Add something at runtime:** use **Add New** in Network Configuration; no code change is needed.
 
+##Images
+
+<img width="1080" height="2198" alt="Screenshot_20261213_232411_ShadowStudio" src="https://github.com/user-attachments/assets/c8fe2937-778b-47be-a6e0-b3aaac9ee6ab" /><img width="1080" height="2198" alt="Screenshot_20261213_232635_ShadowStudio" src="https://github.com/user-attachments/assets/717c8cbb-c9b6-41b3-9e6e-c490af94bad3" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232628_ShadowStudio" src="https://github.com/user-attachments/assets/25b465cd-5916-49b0-a1be-7194f73bb6ae" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232618_ShadowStudio" src="https://github.com/user-attachments/assets/0f587860-ef9c-4541-944d-82bdee636d9b" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232439_ShadowStudio" src="https://github.com/user-attachments/assets/7dec4fde-bb0d-48da-b747-e585be60ea75" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232423_ShadowStudio" src="https://github.com/user-attachments/assets/edbddfbe-546d-4d6c-8870-d2c72009c872" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232420_ShadowStudio" src="https://github.com/user-attachments/assets/e120afb4-114d-49e8-a737-b5e178c3dd27" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232416_ShadowStudio" src="https://github.com/user-attachments/assets/8053a60c-0e22-4c5e-89cb-2b329de466f8" />
+
+<img width="1080" height="2198" alt="Screenshot_20261213_232408_ShadowStudio" src="https://github.com/user-attachments/assets/48cb9563-3997-4497-979d-b96cbf75a169" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232406_ShadowStudio" src="https://github.com/user-attachments/assets/e4121f94-7e21-48a2-a525-d5a4c1e7fd3e" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232400_ShadowStudio" src="https://github.com/user-attachments/assets/44f0ebde-f39f-4eeb-954c-d196f0caed8c" />
+<img width="1080" height="2198" alt="Screenshot_20261213_232358_ShadowStudio" src="https://github.com/user-attachments/assets/d0d38d26-79e2-4108-a2ff-5fe76d93e7ac" />
 
 | 1.4.1 | 8 | Deletion limit removed; Custom URL mode and the ⚙ Advanced Settings dialog added; Custom URL available in Add New |
 | 1.6.2 | 10 | Path Suffix per entry; back button on every screen except Home; "Up to date" badge moved to the right of the version row |
