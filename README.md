@@ -41,10 +41,10 @@ Do these before building a release for your own network.
 
 1. **Update server (optional, only for self-update).** In `app/src/main/res/values/strings.xml`:
    - `update_json_url` is the address of your `latest-update.json` (see [Updater](#updater)).
-   - `truenas_api_key` is sent as `Authorization: Bearer <key>` on both the JSON request and the APK download. It ships as the placeholder `YOUR_TRUENAS_API_KEY_HERE`, so **replace it** or the server will refuse the update check.
+   - `truenas_api_key` is sent as `Authorization: Bearer <key>` on both the JSON request and the APK download. It ships as the placeholder `placeholder`, so **replace it** or the server will refuse the update check.It doesnt specifically rely on Truenas but as of usage it was named that
 2. **Network security config.** `app/src/main/res/xml/network_security_config.xml` does two things:
    - Plain HTTP is allowed to every host (`<base-config cleartextTrafficPermitted="true">`).
-   - The hosts `192.168.1.10` and `100.104.109.14` (and their subdomains) additionally trust only the private root CA in `res/raw/shadow_root_ca.crt`. Replace the hosts and the certificate with your own if you use a private CA.
+   - The hosts `192.168.1.10` and `100.104.109.14` (and their subdomains) additionally trust only the private root CA in `res/raw/placeholder.crt`. Replace the hosts and the certificate with your own if you use a private CA.
 3. **Allow self-install.** Updating uses the system installer, so Android must allow ShadowStudio to install apps (the "Install unknown apps" setting), and nothing like Samsung Auto Blocker may be blocking it. If the system refuses, the Update screen explains this.
 4. **First run.** Open **Settings → Network Configuration**, enter the primary host (and optionally a backup host), set a port for each app you use, and tap **Save Configuration**. Every entry ships with port 0, which means "not configured".
 5. **Signing.** The Gradle build has no signing configuration. Sign release builds yourself (for self-updates the new APK must be signed with the same key as the installed one).
@@ -187,8 +187,6 @@ The server is asked with `Authorization: Bearer <truenas_api_key>`; redirects (3
 ### Auto-update
 When enabled, a 24-hour periodic job is scheduled whose first run is at the next occurrence of the chosen time. It fetches the manifest and, if a newer version exists, downloads and installs it. WorkManager treats the interval as a minimum and may batch runs, so the time is approximate. A failure is retried twice with back-off. Disabling the switch cancels the job.
 
-If auto-update was already enabled before 1.8.1, switch it off and on once so the old one-time job is replaced by the periodic one.
-
 ---
 
 ## Security
@@ -222,18 +220,6 @@ A custom entry is two rows (one in each of the last two tables), created and del
 
 **DataStore** (`shadow_update_prefs`) holds the auto-update switch (default off) and time (default 03:00).
 
-**Migrations** are registered for 2→3 through 9→10. **There is no 1→2 migration and no destructive fallback**, so a database older than version 2 cannot be upgraded. The schema produced by the migrations was checked against the entities.
-
-| Migration | Change |
-|---|---|
-| 2→3 | Dropped tracer log table; rebuilt `app_network_config` |
-| 3→4 | Added `securitySettingsLockEnabled` |
-| 4→5 | Rebuilt `app_network_config` without the tracer host; removed obsolete rows |
-| 5→6 | Added `isHidden`; seeded sort order |
-| 6→7 | Added `serviceType`; inserted the service rows; re-seeded sort order |
-| 7→8 | Created `custom_app_entry` |
-| 8→9 | Added `useCustomUrl`, `customUrl` |
-| 9→10 | Re-keyed `pihole` to `adguardhome` (settings kept); deleted `ripper` and `romm`; added `iconKey` |
 
 **Backup:** `allowBackup` is true, but the data-extraction rules exclude everything, so nothing is backed up or transferred to a new device.
 
@@ -270,8 +256,6 @@ Names are as shown in the app. Port is only a placeholder hint; every entry star
 | `talk-aio` | talk-aio | 8880 | No |
 | `adguardhome` | AdGuard Home | 3000 | **Yes** |
 | `vaultwarden` | VaultWarden | 80 | **Yes** |
-
-Pi-Hole was replaced by AdGuard Home, and Auto Ripper and Game Emu were removed, in 1.8.0.
 
 ---
 
@@ -330,7 +314,7 @@ app/src/main/
 │       ├── viewmodel/                one Hilt ViewModel per screen/feature (UpdateViewModel is a plain AndroidViewModel)
 │       └── theme/                    Color, Theme, Type
 └── res/
-    ├── drawable/                     service icons (ic_*) and the 11 added in 1.8.0 (zz_ic_*)
+    ├── drawable/                     service icons (ic_*) (zz_ic_*)
     ├── values/                       strings.xml, colors.xml (legacy), themes.xml
     ├── xml/                          network_security_config, backup/extraction rules, file_paths
     └── raw/shadow_root_ca.crt
